@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.73",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.73.exe",
-    "sha256": "583717782d2cc06f388d7f8f3962603ac3cba132f8fb01a4b175b7b539b582d0",
-    "size": 86472005,
-    "notes": "카톡 중계: 방 세트(1번방·2번방…, 세트마다 읽는 방·보내는 방·속도 따로, 이름 바꾸기), 쇼핑몰마다 ON/OFF, 수수료 문구 한 번만 + 아래 한 칸 띄우기",
-    "published_at": "2026-11-26T10:03:44Z"
+    "version": "0.7.74",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.74.exe",
+    "sha256": "142a6d06c477acd982fbcd4949ce938900f6aad43c21964c88739e08d09bf3e4",
+    "size": 86512924,
+    "notes": "카드뉴스 만들기 화면 오른쪽 빈 곳에 작은 대기열(시작·멈춤·빼기), '링크로 만들기' 옆에 '⏹ 중단' 버튼(만들던 걸 바로 멈춤, 제미나이 기다리는 중에도)",
+    "published_at": "2026-11-30T10:30:00Z"
   },
-  "signature": "TpQqCXtwtceTs6KnXtov8GqUxtOflVa9Zn4F2BImCFwVlmjBqQL5YbtEdowHxD5vodGJN6cjZGOPVqaW+kSbCA=="
+  "signature": "19NqWEiLvpWt8QNyTgSNP050yz3X5hUDO+6EGrTqed2dlkAAkOkl055wSvKPxb0GYCn37ZYfdmpHj8Ana2xYBA=="
 }
