@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.74",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.74.exe",
-    "sha256": "142a6d06c477acd982fbcd4949ce938900f6aad43c21964c88739e08d09bf3e4",
-    "size": 86512924,
-    "notes": "카드뉴스 만들기 화면 오른쪽 빈 곳에 작은 대기열(시작·멈춤·빼기), '링크로 만들기' 옆에 '⏹ 중단' 버튼(만들던 걸 바로 멈춤, 제미나이 기다리는 중에도)",
-    "published_at": "2026-11-30T10:30:00Z"
+    "version": "0.7.75",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.75.exe",
+    "sha256": "46cd7884da50d3f4a2bba5bdf64a05e13dfa3412b074573d6c670558fdcb7682",
+    "size": 85631158,
+    "notes": "설정 → 🤖 AI 연동: API 키 없이 클로드 코드(클로드 구독)나 코덱스(챗GPT 구독)로 AI 기능 쓰기. 못 찾으면 '직접 찾아 고르기', 로그인 창 자동 열기. 카톡 중계 말투 바꾸기·창 사진 읽기도 지원.",
+    "published_at": "2026-12-10T09:10:45Z"
   },
-  "signature": "19NqWEiLvpWt8QNyTgSNP050yz3X5hUDO+6EGrTqed2dlkAAkOkl055wSvKPxb0GYCn37ZYfdmpHj8Ana2xYBA=="
+  "signature": "aq2XV5GdlncNMoDSwu/UlNKq3BOMVbTiKBJvsyE4VPxbuFUVe9fjXNez3U1fTd3jdEAepLGJSnML02mxKcHOAg=="
 }
