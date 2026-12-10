@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.75",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.75.exe",
-    "sha256": "46cd7884da50d3f4a2bba5bdf64a05e13dfa3412b074573d6c670558fdcb7682",
-    "size": 85631158,
-    "notes": "설정 → 🤖 AI 연동: API 키 없이 클로드 코드(클로드 구독)나 코덱스(챗GPT 구독)로 AI 기능 쓰기. 못 찾으면 '직접 찾아 고르기', 로그인 창 자동 열기. 카톡 중계 말투 바꾸기·창 사진 읽기도 지원.",
-    "published_at": "2026-12-10T09:10:45Z"
+    "version": "0.7.76",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.76.exe",
+    "sha256": "f76d40e73834a8f8b039697a8d81a2cd1dff5a9aaefe3179ad249e3118c2b206",
+    "size": 85711022,
+    "notes": "쓰레드 스튜디오에 대시보드, 글 작성(스하리·쿠파스·AI 생성기), 계정 키우기·수익화 농장, 나의 보석함, 직찰 자료, 크롬 확장(포텐셜 점수)을 넣었어요.",
+    "published_at": "2026-12-10T12:54:39Z"
   },
-  "signature": "aq2XV5GdlncNMoDSwu/UlNKq3BOMVbTiKBJvsyE4VPxbuFUVe9fjXNez3U1fTd3jdEAepLGJSnML02mxKcHOAg=="
+  "signature": "k+zjHP9l0pk2/ouc3b9wqa+jwYRYIWdkAuXmHGm3hsF2HS+i3fBGxnq7sj8JR7IylD5MHELq2rP9waUAbcUuCA=="
 }
