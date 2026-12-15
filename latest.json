@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.77",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.77.exe",
-    "sha256": "cfe24a6186c1a21b02988c358f2c2f51532501e5102275a00dcb81656aba523c",
-    "size": 85897576,
-    "notes": "카톡 중계: 새 카톡 PC(26.11) 대응 — 클립보드 없이 읽고 보내기 / 토스 링크: 상품 지도 넓힘 + 폰 토스 앱으로 바꾸기 선택 / 로고를 누르면 🧭 내 관리판(수익·구독·카드·계정·퀘스트·캘린더·드라이브, PC·카톡 알림)",
-    "published_at": "2026-12-15T07:04:06Z"
+    "version": "0.7.78",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.78.exe",
+    "sha256": "33775c4888f9c2fbd145d634f41f57df1a7d281ae19cd8701a8708562206abfc",
+    "size": 85943819,
+    "notes": "카톡 중계: 📊 가격비교 카드(지금 글이 제일 쌀 때만) · 📈 가격 그래프(최저가 근처일 때) 같이 보내기, 🔁 폭락·오류급 가격 자동 다시 보내기 + 👀 지켜보기 목록. 내 관리판 수익에 G마켓 큐레이터 줄 추가.",
+    "published_at": "2026-12-15T08:05:49Z"
   },
-  "signature": "iTnUOXnKXyY3tDNlkKHqO3sifoikcM949N2Prtv3JBuCHaoo6Xh1spQ1fuK0s7308gWxmAUxCnYSZkpWck4wDw=="
+  "signature": "rOJUW5ftTZqawi1OWodoOJI7KUWnSQEMBSVlHK969jBLdeIGiFmsqdCLbT9fpMXVH02cYBMjNftaeClnZaLiCw=="
 }
