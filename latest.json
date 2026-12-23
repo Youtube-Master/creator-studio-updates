@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.81",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.81.exe",
-    "sha256": "ad80a9c81efd30335d86bc7ce3dcd904bfda26627297f3ed19df7c6713871288",
-    "size": 86511624,
-    "notes": "새 메뉴 3개: 🎞 작품 소재(하루 3번 자동으로 모으기, 매일 아침 8시 디스코드 추천, 📅 시즌 달력, 📖 365일 역사) · 🎬 원클릭 제작 · 👀 검수함",
-    "published_at": "2026-12-23T21:16:31Z"
+    "version": "0.7.82",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.82.exe",
+    "sha256": "5d06c113d35c8b3b653c0f5e8c20dbba2510c1a5a61ab8bf73475f93732c6e11",
+    "size": 86516317,
+    "notes": "작품 소재: vidIQ 그래프 읽기 고침, 식은 작품은 처음 모은 뒤 3시간이면 알아서 다시 재기, '🔄 vidIQ로 지금 확인' 버튼",
+    "published_at": "2026-12-23T21:51:08Z"
   },
-  "signature": "ZzW17A4+NaGnExftb81x5kzc6g22dX6rBjmxdzHDiltKmCf5x2PiF9ofBUTagX1sAYKWkC/JmbHy1JegNFKmBg=="
+  "signature": "t6hjgmV1I3rDQpARh5fD9Em41+jueQU98eZUipgAips3vJEPZRNgVkdd5t7giNWOkxcAG1kW8G8Afgg3JmfLBQ=="
 }
