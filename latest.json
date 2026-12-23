@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.80",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.80.exe",
-    "sha256": "109daf39604ed7d416cfa14ad60b248094fd35baf1723e1d06f4e4d4c3168863",
-    "size": 86009129,
-    "notes": "카드뉴스: 제미나이 새 화면(⋯ 메뉴 안 다운로드)에서 그림을 받아 'Kie API 키가 없어요' 오류 해결, Kie 키가 없으면 진짜 이유 표시. 폰 연결: 무선 디버깅 한 번 되면 계속 유지(카드뉴스·토스), USB 연결 안 될 때 이유 안내.",
-    "published_at": "2026-12-16T09:56:09Z"
+    "version": "0.7.81",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.81.exe",
+    "sha256": "ad80a9c81efd30335d86bc7ce3dcd904bfda26627297f3ed19df7c6713871288",
+    "size": 86511624,
+    "notes": "새 메뉴 3개: 🎞 작품 소재(하루 3번 자동으로 모으기, 매일 아침 8시 디스코드 추천, 📅 시즌 달력, 📖 365일 역사) · 🎬 원클릭 제작 · 👀 검수함",
+    "published_at": "2026-12-23T21:16:31Z"
   },
-  "signature": "8pLVTgLAy8dmPWK8cGkElG2zUK6Fojzyw3ud2RmLo3I5Wh/LvhBEp1KeqJ65K/l09E2HTy3hSTPhEoTW68fqBQ=="
+  "signature": "ZzW17A4+NaGnExftb81x5kzc6g22dX6rBjmxdzHDiltKmCf5x2PiF9ofBUTagX1sAYKWkC/JmbHy1JegNFKmBg=="
 }
