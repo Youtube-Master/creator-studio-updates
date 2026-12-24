@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.83",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.83.exe",
-    "sha256": "94b094d541c74d5009694a4e239b979402c9e58e77f63c9872d5d1384e4a153d",
-    "size": 86564580,
-    "notes": "작품 소재: 🌟 뜨는 인물 칸(근거, 이유, 연관 작품), 3일 안에 폭발한 쇼츠의 인물, 작품 포스터와 인물 사진",
-    "published_at": "2026-12-24T16:37:10Z"
+    "version": "0.7.84",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.84.exe",
+    "sha256": "fc25314bc3a2ffa386fc3202a8663996c6319d9c2a2aa497c69ccc734930d809",
+    "size": 86611084,
+    "notes": "작품 소재 🛍 연예인 꿀템: 🎯 사람·쇼핑 클릭·쇼츠 트래픽이 다 겹치는 꿀템 하루 5개(쓸 장면·본인 말 시간, 근거, 구매 링크) + 아침 디스코드, ❄️ 식은 꿀템, 👤 사람별 꿀템, 설정 🛒 쇼핑 클릭 키",
+    "published_at": "2026-12-24T23:14:36Z"
   },
-  "signature": "jHyhivThR40kKOwrUCXSIO00uuUdXoqRbQnB89J4HsPpoCd90tsoJ7J66MXO4NZ1Ke/FGz2Afx1jne0wRb74Dw=="
+  "signature": "70DbjMG47S8sb3TRyF3Oug3Ypkfn0HiyrnKQLDpUzyKdpkotsVMsDxatuQbMwqfPLi9jsm9m9YP2KvaZwH0YDA=="
 }
