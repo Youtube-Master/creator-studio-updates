@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.86",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.86.exe",
-    "sha256": "4866645e7feeb1e18a3c61654b001d13dd51102cb3580e0a0b0f40db7d29f8c2",
-    "size": 86632223,
-    "notes": "작품 소재 맨 앞에 👑 지금 하면 좋은 작품 5개 칸이 생겼어요(매일 아침 8시 디스코드로도 보내요). 식은 작품에 '지금 하면 좋은 이유'가 나와요. 저작권 위험을 방송사·배급사 기준표로 매겨요.",
-    "published_at": "2026-12-25T03:18:46Z"
+    "version": "0.7.87",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.87.exe",
+    "sha256": "5d10f7db3a870099c2f0f4dbc42dac9891baf45ed565094d8cf5e205f2c14f67",
+    "size": 86642500,
+    "notes": "왼쪽 메뉴에 🏅 랭킹형과 🛍 연예인 쇼핑쇼츠가 따로 생겼어요. 랭킹형은 작품, 일반인, 방송 밈, 쇼핑템을 주제로 묶고 뜨는 인물·지금 트래픽과 이어 줘요. 작품 소재를 영화·드라마·예능으로 나눠 볼 수 있어요.",
+    "published_at": "2026-12-25T05:34:26Z"
   },
-  "signature": "7QDyt+B5AifT2oaNU29IE65wJ9BGdLNEArY3jZHBRSjmMwqQO0VNHAPgRFkq4+N1jLSAH6C+5OjvBm2S8v2+BA=="
+  "signature": "R5mvIICokMGcS4GvRNRgOEhqAgZ2eiBRvdsKts/1Qy2HX7Eq1sz41Bbtbi0r9yjiLL75qB6VJCMEKGhJ97xJAA=="
 }
