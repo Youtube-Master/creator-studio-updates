@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.85",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.85.exe",
-    "sha256": "558f4a02a21d6cc0e7515b81be7a69df55fd6592fdc61ecc084ab404b62d72e3",
-    "size": 86622966,
-    "notes": "작품을 찾으면 🏅 종합 점수(100점)와 S~D 등급이 나와요. 경쟁, 예전에 터진 크기, 지금 타이밍, 저작권 위험을 합쳐서 매기고 트래픽도 같이 보여 줘요.",
-    "published_at": "2026-12-25T02:41:54Z"
+    "version": "0.7.86",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.86.exe",
+    "sha256": "4866645e7feeb1e18a3c61654b001d13dd51102cb3580e0a0b0f40db7d29f8c2",
+    "size": 86632223,
+    "notes": "작품 소재 맨 앞에 👑 지금 하면 좋은 작품 5개 칸이 생겼어요(매일 아침 8시 디스코드로도 보내요). 식은 작품에 '지금 하면 좋은 이유'가 나와요. 저작권 위험을 방송사·배급사 기준표로 매겨요.",
+    "published_at": "2026-12-25T03:18:46Z"
   },
-  "signature": "VpcTqJfiS1EBOpWdgCS2R+R4tFY/L3pwdh6EA0IKC+Xy6hr2AmMBsS4vZ+0PUbEdiUjzAfiuIXMF2NF2BzU0Ag=="
+  "signature": "7QDyt+B5AifT2oaNU29IE65wJ9BGdLNEArY3jZHBRSjmMwqQO0VNHAPgRFkq4+N1jLSAH6C+5OjvBm2S8v2+BA=="
 }
