@@ -1,11 +1,11 @@
 {
   "payload": {
-    "version": "0.7.84",
-    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.84.exe",
-    "sha256": "fc25314bc3a2ffa386fc3202a8663996c6319d9c2a2aa497c69ccc734930d809",
-    "size": 86611084,
-    "notes": "작품 소재 🛍 연예인 꿀템: 🎯 사람·쇼핑 클릭·쇼츠 트래픽이 다 겹치는 꿀템 하루 5개(쓸 장면·본인 말 시간, 근거, 구매 링크) + 아침 디스코드, ❄️ 식은 꿀템, 👤 사람별 꿀템, 설정 🛒 쇼핑 클릭 키",
-    "published_at": "2026-12-24T23:14:36Z"
+    "version": "0.7.85",
+    "url": "https://raw.githubusercontent.com/Youtube-Master/creator-studio-updates/main/releases/CreatorStudio-Setup-0.7.85.exe",
+    "sha256": "558f4a02a21d6cc0e7515b81be7a69df55fd6592fdc61ecc084ab404b62d72e3",
+    "size": 86622966,
+    "notes": "작품을 찾으면 🏅 종합 점수(100점)와 S~D 등급이 나와요. 경쟁, 예전에 터진 크기, 지금 타이밍, 저작권 위험을 합쳐서 매기고 트래픽도 같이 보여 줘요.",
+    "published_at": "2026-12-25T02:41:54Z"
   },
-  "signature": "70DbjMG47S8sb3TRyF3Oug3Ypkfn0HiyrnKQLDpUzyKdpkotsVMsDxatuQbMwqfPLi9jsm9m9YP2KvaZwH0YDA=="
+  "signature": "VpcTqJfiS1EBOpWdgCS2R+R4tFY/L3pwdh6EA0IKC+Xy6hr2AmMBsS4vZ+0PUbEdiUjzAfiuIXMF2NF2BzU0Ag=="
 }
